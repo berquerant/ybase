@@ -18,11 +18,11 @@ jobs:
   actions-lock-verify:
     permissions:
       contents: read # checkout repository to verify actions.lock
-    uses: berquerant/reusable-workflows/.github/workflows/actions-lock-verify.yml@v0.10.1
+    uses: berquerant/reusable-workflows/.github/workflows/actions-lock-verify.yml@v0.12.0
 
   ci:
     permissions:
       contents: read # checkout repository for Go CI
-    uses: berquerant/reusable-workflows/.github/workflows/go-ci.yml@v0.10.1
+    uses: berquerant/reusable-workflows/.github/workflows/go-ci.yml@v0.12.0
     with:
       test-command: make test
